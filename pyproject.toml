@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-whitebox"
+version = "0.1.6"
+description = "Exact-read white-box neural verification instrument, SwiGLU editing & RDT algebra, and Semantic C14 v3 certificates."
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "verification-kernel>=0.1.6,<0.2"
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.1"]
+hf = ["transformers>=4.40", "safetensors>=0.4"]
+symbolic = ["scipy>=1.11", "sympy>=1.12"]
+all = ["torch>=2.1", "transformers>=4.40", "safetensors>=0.4", "scipy>=1.11", "sympy>=1.12"]
+
+[project.scripts]
+atlas-whitebox = "atlas_whitebox.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/atlas-whitebox"
+Repository = "https://github.com/OperatorPhoenix/atlas-whitebox"
+Issues = "https://github.com/OperatorPhoenix/atlas-whitebox/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.c", "*.h", "*.json", "*.html", "*.css", "*.js", "*.ico", "*.csv", "*.jsonl", "*.md", "*.txt"]

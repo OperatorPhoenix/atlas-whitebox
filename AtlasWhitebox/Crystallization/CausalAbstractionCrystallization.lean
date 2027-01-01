@@ -1,0 +1,10 @@
+import AtlasWhitebox.Crystallization.CausalAbstractionCrystallization.FaithfulAbstractions
+import AtlasWhitebox.Crystallization.CausalAbstractionCrystallization.CoarsestCrystalQuotient
+import AtlasWhitebox.Crystallization.CausalAbstractionCrystallization.TowerAndHorizonInheritance
+import AtlasWhitebox.Crystallization.CausalAbstractionCrystallization.UnfaithfulnessAndMibBridge
+
+/-!
+# Causal Abstraction as Effective Crystallization & Finite-Witness Unfaithfulness Obstructions
+
+Thin umbrella re-exporting the four topic-scoped sub-modules of `CausalAbstractionCrystallization`.
+-/

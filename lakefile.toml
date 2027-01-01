@@ -1,0 +1,46 @@
+name = "atlas-whitebox"
+version = "0.1.6"
+defaultTargets = ["AtlasWhitebox"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.32.1"
+
+[[require]]
+name = "verification-kernel"
+git = "https://github.com/OperatorPhoenix/verification-kernel.git"
+rev = "2f642f4fa5e81e873d0d80839e2ce054700ce51d"
+
+[[require]]
+name = "formal-mathematics"
+git = "https://github.com/OperatorPhoenix/formal-mathematics.git"
+rev = "ca5b67672d77ba196ff7ca3bfe8378bef4423fdf"
+
+[[require]]
+name = "exact-numerics"
+git = "https://github.com/OperatorPhoenix/exact-numerics.git"
+rev = "222d8dbd106f65b24145c0f34ed160aba1bc1fd9"
+
+[[require]]
+name = "economic-networks"
+git = "https://github.com/OperatorPhoenix/economic-networks.git"
+rev = "406d0de6985b3b8e88609d731c1a5b0ae08af45a"
+
+[[require]]
+name = "algebraic-inference"
+git = "https://github.com/OperatorPhoenix/algebraic-inference.git"
+rev = "56dfdd3a314c09700b64be6775fc3490d0012a42"
+
+[[require]]
+name = "relic"
+git = "https://github.com/OperatorPhoenix/relic.git"
+rev = "83d7cd6bf91b53c1856e194a4719b1bf20161aa2"
+
+[[require]]
+name = "sequence-optim"
+git = "https://github.com/OperatorPhoenix/sequence-optim.git"
+rev = "bd5bc687abb7b74c4ad64efd63a76e34a0f9f13a"
+
+[[lean_lib]]
+name = "AtlasWhitebox"

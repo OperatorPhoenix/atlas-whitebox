@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'ATLAS Whitebox (atlas-whitebox): Weight-Native Neural Network Forensics, SwiGLU Diff Algebra,
+  and Flip-Radius Certificates'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/atlas-whitebox
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/atlas-whitebox/blob/main/LICENSE
+abstract: Weight-native neural inspection and Lean 4 verification package computing zero-surrogate attention
+  identifiability, four-channel nonlinear SwiGLU adapter cross-terms, disjoint prune-and-graft merges,
+  quadratic concept-erasure firewalls, and sharp equal-bias relative flip-radius certificates directly
+  from parameter matrices.
+keywords:
+- atlas-whitebox
+- mechanistic-interpretability
+- swiglu
+- model-merging
+- concept-erasure
+- lean4
+references:
+- type: report
+  title: 'P03: Weight-Native Exact Transformer Forensics'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P03_whitebox_llm_forensics_and_algebraic_inference.md
